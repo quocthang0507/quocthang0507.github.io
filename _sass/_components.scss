@@ -1196,6 +1196,32 @@ body.dark-mode {
   }
 }
 
+.btn.year-month-open-button {
+  flex: 0 0 44px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: var(--nm-radius-sm);
+  box-shadow: none !important;
+  line-height: 1;
+
+  &:hover {
+    transform: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+  }
+}
+
+.btn.year-month-open-button:hover,
+.btn.year-month-open-button:active,
+.btn.year-month-open-button:focus {
+  box-shadow: none !important;
+}
+
 .calendar-date-pill {
   border-radius: 999px;
 }

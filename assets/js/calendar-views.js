@@ -718,8 +718,8 @@ document.addEventListener('DOMContentLoaded', function () {
                                 <a href="${esc(monthUrl)}" class="fw-bold text-decoration-none year-month-link">
                                     ${esc(monthTitle)}
                                 </a>
-                                <a href="${esc(monthUrl)}" class="btn btn-sm btn-outline-primary py-0 px-2 calendar-no-print" title="${esc(tr('cal.open_month', 'Xem chi tiết tháng'))}">
-                                    <i class="fas fa-external-link-alt fa-xs"></i>
+                                <a href="${esc(monthUrl)}" class="btn btn-outline-primary year-month-open-button calendar-no-print" title="${esc(tr('cal.open_month', 'Xem chi tiết tháng'))}" aria-label="${esc(tr('cal.open_month', 'Xem chi tiết tháng'))}">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i>
                                 </a>
                             </div>
                             <div class="card-body p-2">

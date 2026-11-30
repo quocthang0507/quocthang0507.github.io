@@ -665,7 +665,6 @@
                       <button type="button" class="btn btn-outline-primary" id="dateNextBtn"><i class="fas fa-chevron-right"></i></button>
                     </div>
                     <button type="button" class="btn btn-outline-success" id="dateCopyBtn"><i class="fas fa-copy"></i> ${esc(tr('lunar.copy', 'Sao chép'))}</button>
-                    <button type="button" class="btn btn-secondary" id="dateCloseBtn" data-bs-dismiss="modal">${esc(tr('lunar.close', 'Đóng'))}</button>
                   </div>
                 </div>
               </div>
@@ -676,10 +675,6 @@
         const copyBtnEl = modal.querySelector('#dateCopyBtn');
         if (copyBtnEl) {
             copyBtnEl.innerHTML = `<i class="fas fa-copy"></i> ${esc(tr('lunar.copy', 'Sao chép'))}`;
-        }
-        const closeBtnEl = modal.querySelector('#dateCloseBtn');
-        if (closeBtnEl) {
-            closeBtnEl.textContent = tr('lunar.close', 'Đóng');
         }
 
         const titleEl = modal.querySelector('#dateDetailsTitle');
@@ -759,26 +754,26 @@
                         <div class="col-sm-6">
                             <div class="p-2 border rounded bg-light-subtle h-100">
                                 <strong class="small text-secondary d-block mb-1">${esc(tr('lunar.day_canchi', 'Can Chi ngày'))}</strong>
-                                <span class="fs-6 fw-bold text-dark">${esc(goodBadInfo.dayCanChi)}</span>
+                                <span class="fs-6 fw-bold text-body">${esc(goodBadInfo.dayCanChi)}</span>
                             </div>
                         </div>
                         <div class="col-sm-6">
                             <div class="p-2 border rounded bg-light-subtle h-100">
                                 <strong class="small text-secondary d-block mb-1">${esc(tr('lunar.zodiac_star', 'Sao hoàng đạo'))}</strong>
-                                <span class="fs-6 fw-bold text-dark">${esc(starText)}</span>
+                                <span class="fs-6 fw-bold text-body">${esc(starText)}</span>
                             </div>
                         </div>
                     </div>
                     <div class="row g-2 mt-1">
                         <div class="col-sm-6">
                             <div class="p-2 rounded bg-success-subtle h-100">
-                                <strong class="small text-success-emphasis d-block mb-1"><i class="fas fa-check-circle"></i> ${esc(tr('lunar.should_do', 'Nên làm'))}</strong>
+                                <strong class="small text-success d-block mb-1"><i class="fas fa-check-circle"></i> ${esc(tr('lunar.should_do', 'Nên làm'))}</strong>
                                 <span class="small text-dark-emphasis d-block mt-1">${esc(shouldDo)}</span>
                             </div>
                         </div>
                         <div class="col-sm-6">
                             <div class="p-2 rounded bg-danger-subtle h-100">
-                                <strong class="small text-danger-emphasis d-block mb-1"><i class="fas fa-times-circle"></i> ${esc(tr('lunar.should_avoid', 'Kiêng kỵ'))}</strong>
+                                <strong class="small text-danger d-block mb-1"><i class="fas fa-times-circle"></i> ${esc(tr('lunar.should_avoid', 'Kiêng kỵ'))}</strong>
                                 <span class="small text-dark-emphasis d-block mt-1">${esc(shouldAvoid)}</span>
                             </div>
                         </div>

@@ -77,7 +77,7 @@ sitemap:
                         </div>
                         <div class="col-md-7">
                             <label for="alarm-sound-select" class="form-label fw-bold small" data-i18n="alarm.sound">Âm thanh chuông báo</label>
-                            <div class="input-group">
+                            <div class="input-group sound-preview-group">
                                 <select id="alarm-sound-select" class="form-select">
                                     <option value="digital" data-i18n="alarm.sound_digital">Chuông kỹ thuật số</option>
                                     <option value="classic" data-i18n="alarm.sound_classic">Chuông reo cổ điển</option>
@@ -85,7 +85,7 @@ sitemap:
                                     <option value="bell" data-i18n="alarm.sound_bell">Chuông thanh thoát</option>
                                 </select>
                                 <button type="button" id="alarm-test-sound-btn" class="btn btn-outline-primary" title="Nghe thử">
-                                    <i class="fas fa-volume-up"></i>
+                                    <i class="fas fa-volume-up" aria-hidden="true"></i><span data-i18n="wheel.test_sound">Nghe thử</span>
                                 </button>
                             </div>
                         </div>

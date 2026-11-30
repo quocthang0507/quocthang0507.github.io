@@ -300,12 +300,18 @@ li.nav-item.dropdown {
 .nav-actions-group {
   margin-left: 0.85rem;
   padding: 0.25rem 0;
+  align-items: center;
+  gap: 0.5rem;
 
   @media (max-width: 991.98px) {
     margin-left: 0;
     margin-top: 0.5rem;
     padding: 0.5rem 0.15rem;
   }
+}
+
+.nav-action-label-mobile {
+  display: none;
 }
 
 // Reduce extra margin
@@ -315,6 +321,36 @@ li.nav-item.dropdown {
 
 // ─── Mobile Styling ───
 @media (max-width: 991.98px) {
+  .nav-action-label-mobile {
+    display: inline;
+  }
+
+  .navbar-nav > .nav-actions-group {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .nav-actions-group > button {
+    width: 100%;
+    min-height: 44px;
+    height: auto;
+    padding: 0 0.85rem;
+    justify-content: flex-start;
+  }
+
+  .navbar-nav > .nav-actions-group > button {
+    border: 1px solid rgba(var(--bs-primary-rgb), 0.22);
+    border-radius: var(--nm-radius-sm);
+    box-shadow: none !important;
+  }
+
+  .navbar-nav > .nav-actions-group > button:focus-visible {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+  }
+
   .navbar-collapse {
     background: var(--nm-bg);
     border-radius: var(--nm-radius-md);
