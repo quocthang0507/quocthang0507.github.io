@@ -1,110 +1,5 @@
 [
   {
-    "date": "2025-12-26",
-    "rates": {
-      "USD": {
-        "buyCash": 26054,
-        "buyTransfer": 26084,
-        "sell": 26384
-      },
-      "EUR": {
-        "buyCash": 30166.87,
-        "buyTransfer": 30471.59,
-        "sell": 31757.33
-      },
-      "GBP": {
-        "buyCash": 34574.8,
-        "buyTransfer": 34924.04,
-        "sell": 36042.55
-      },
-      "JPY": {
-        "buyCash": 162.06,
-        "buyTransfer": 163.69,
-        "sell": 172.35
-      },
-      "AUD": {
-        "buyCash": 17168.37,
-        "buyTransfer": 17341.79,
-        "sell": 17897.19
-      },
-      "SGD": {
-        "buyCash": 19919.2,
-        "buyTransfer": 20120.41,
-        "sell": 20806.39
-      },
-      "THB": {
-        "buyCash": 746.43,
-        "buyTransfer": 829.37,
-        "sell": 864.54
-      },
-      "CAD": {
-        "buyCash": 18729.66,
-        "buyTransfer": 18918.85,
-        "sell": 19524.77
-      },
-      "CHF": {
-        "buyCash": 32491.69,
-        "buyTransfer": 32819.88,
-        "sell": 33871.01
-      },
-      "HKD": {
-        "buyCash": 3283.09,
-        "buyTransfer": 3316.25,
-        "sell": 3443.06
-      },
-      "CNY": {
-        "buyCash": 3654.61,
-        "buyTransfer": 3691.52,
-        "sell": 3809.75
-      },
-      "DKK": {
-        "buyCash": null,
-        "buyTransfer": 4068.84,
-        "sell": 4224.43
-      },
-      "INR": {
-        "buyCash": null,
-        "buyTransfer": 291.34,
-        "sell": 303.88
-      },
-      "KRW": {
-        "buyCash": 15.65,
-        "buyTransfer": 17.38,
-        "sell": 18.86
-      },
-      "KWD": {
-        "buyCash": null,
-        "buyTransfer": 85051.78,
-        "sell": 89174.26
-      },
-      "MYR": {
-        "buyCash": null,
-        "buyTransfer": 6441.16,
-        "sell": 6581.3
-      },
-      "NOK": {
-        "buyCash": null,
-        "buyTransfer": 2574.07,
-        "sell": 2683.22
-      },
-      "RUB": {
-        "buyCash": null,
-        "buyTransfer": 320.51,
-        "sell": 354.79
-      },
-      "SAR": {
-        "buyCash": null,
-        "buyTransfer": 6964.25,
-        "sell": 7263.97
-      },
-      "SEK": {
-        "buyCash": null,
-        "buyTransfer": 2806.71,
-        "sell": 2925.72
-      }
-    }
-  },
-  {
     "date": "2025-12-27",
     "rates": {
       "USD": {
@@ -38321,6 +38216,111 @@
         "buyCash": 25750,
         "buyTransfer": 25780,
         "sell": 26160
+      }
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "rates": {
+      "AUD": {
+        "buyCash": 16482.48,
+        "buyTransfer": 16648.97,
+        "sell": 17182.5
+      },
+      "CAD": {
+        "buyCash": 17609.33,
+        "buyTransfer": 17787.2,
+        "sell": 18357.21
+      },
+      "CHF": {
+        "buyCash": 29239.67,
+        "buyTransfer": 29535.02,
+        "sell": 30481.49
+      },
+      "CNY": {
+        "buyCash": 3792.13,
+        "buyTransfer": 3830.43,
+        "sell": 3953.18
+      },
+      "DKK": {
+        "buyCash": null,
+        "buyTransfer": 3639.67,
+        "sell": 3778.92
+      },
+      "EUR": {
+        "buyCash": 27002.83,
+        "buyTransfer": 27275.59,
+        "sell": 28426.99
+      },
+      "GBP": {
+        "buyCash": 32335.1,
+        "buyTransfer": 32661.72,
+        "sell": 33708.39
+      },
+      "HKD": {
+        "buyCash": 3218.65,
+        "buyTransfer": 3251.17,
+        "sell": 3375.55
+      },
+      "INR": {
+        "buyCash": null,
+        "buyTransfer": 275.85,
+        "sell": 287.73
+      },
+      "JPY": {
+        "buyCash": 155.1,
+        "buyTransfer": 156.67,
+        "sell": 165.79
+      },
+      "KRW": {
+        "buyCash": 16.87,
+        "buyTransfer": 18.75,
+        "sell": 20.34
+      },
+      "KWD": {
+        "buyCash": null,
+        "buyTransfer": 83207.43,
+        "sell": 87242.1
+      },
+      "MYR": {
+        "buyCash": null,
+        "buyTransfer": 6178.29,
+        "sell": 6312.83
+      },
+      "NOK": {
+        "buyCash": null,
+        "buyTransfer": 2564.71,
+        "sell": 2673.5
+      },
+      "RUB": {
+        "buyCash": null,
+        "buyTransfer": 300.32,
+        "sell": 332.45
+      },
+      "SAR": {
+        "buyCash": null,
+        "buyTransfer": 6877.42,
+        "sell": 7173.54
+      },
+      "SEK": {
+        "buyCash": null,
+        "buyTransfer": 2419.96,
+        "sell": 2522.62
+      },
+      "SGD": {
+        "buyCash": 19447.7,
+        "buyTransfer": 19644.15,
+        "sell": 20314.26
+      },
+      "THB": {
+        "buyCash": 673.98,
+        "buyTransfer": 748.86,
+        "sell": 780.63
+      },
+      "USD": {
+        "buyCash": 25740,
+        "buyTransfer": 25770,
+        "sell": 26150
       }
     }
   }

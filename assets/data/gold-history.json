@@ -2858,5 +2858,70 @@
         "sell": 134400
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "rates": {
+      "ha_noi_pnj": {
+        "buy": 125000,
+        "date_label": "30/12/2026",
+        "label": "Hà Nội PNJ",
+        "sell": 129500
+      },
+      "ha_noi_sjc": {
+        "buy": 130400,
+        "date_label": "30/12/2026",
+        "label": "Hà Nội SJC",
+        "sell": 134400
+      },
+      "nu_trang_99.99percent": {
+        "buy": 129699.99999999999,
+        "date_label": "30/12/2026",
+        "label": "Nữ Trang 99.99%",
+        "sell": 133700
+      },
+      "nu_trang_99percent": {
+        "buy": 125376,
+        "date_label": "30/12/2026",
+        "label": "Nữ Trang 99%",
+        "sell": 132376
+      },
+      "sjc_1l_10l": {
+        "buy": 130400,
+        "date_label": "30/12/2026",
+        "label": "SJC 1L, 10L, 1KG",
+        "sell": 134400
+      },
+      "sjc_2c_1c_5_phan": {
+        "buy": 130400,
+        "date_label": "30/12/2026",
+        "label": "SJC 2c, 1C, 5 phân",
+        "sell": 134430
+      },
+      "sjc_5c": {
+        "buy": 130400,
+        "date_label": "30/12/2026",
+        "label": "SJC 5c",
+        "sell": 134420
+      },
+      "thegioi": {
+        "buy": 3549.6,
+        "date_label": "30/12/2026",
+        "label": "Giá vàng thế giới",
+        "sell": 3551.6
+      },
+      "tphcm_pnj": {
+        "buy": 125000,
+        "date_label": "30/12/2026",
+        "label": "TPHCM PNJ",
+        "sell": 129500
+      },
+      "tphcm_sjc": {
+        "buy": 130400,
+        "date_label": "30/12/2026",
+        "label": "TPHCM SJC",
+        "sell": 134400
+      }
+    }
   }
 ]
